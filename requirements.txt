@@ -1,0 +1,6 @@
+ftfy
+packaging
+regex
+numpy>=1.24,<2.0
+yapf==0.40.1
+tqdm
